@@ -1,6 +1,3 @@
-Koschei 1.4 release notes
----
-
 New features:
 - Improved performance and scalability of build and repository resolution
     - Parallel downloading and loading of yum repositories
